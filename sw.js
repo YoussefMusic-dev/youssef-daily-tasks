@@ -2,8 +2,8 @@
 const VERSION = 'ydt-v1'
 const PRECACHE = [
   "./",
-  "./assets/index-DCAIYAkU.js",
-  "./assets/style-lQ0-jWwP.css",
+  "./assets/index-D7c4Ulat.js",
+  "./assets/style-AmF_Yv-L.css",
   "./assets/vendor-BTtp65hk.js",
   "./fonts/inter-latin-var.woff2",
   "./icons/badge-72.png",
